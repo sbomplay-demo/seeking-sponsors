@@ -1,0 +1,20 @@
+# Python packages whose maintainers actively seek sponsors
+
+# httpx - Modern async HTTP client, maintainer seeks sponsors
+httpx==0.26.0
+
+# uvicorn - ASGI server, actively seeking sponsorship
+uvicorn==0.26.0
+
+# pydantic - Data validation, maintainer has GitHub Sponsors
+pydantic==2.5.3
+
+# fastapi - Web framework, maintainer actively seeks sponsors
+fastapi==0.108.0
+
+# rich - Terminal formatting, maintainer has active sponsorship
+rich==13.7.0
+
+# black - Code formatter, PSF project seeking funding
+black==23.12.1
+
